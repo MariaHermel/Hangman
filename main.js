@@ -189,8 +189,6 @@ function startGame(){
                     document.getElementById('gameWindow').classList.add('hidden');
                     document.getElementById('firstWindow').classList.remove('hidden');
                     closeMessage();
-                    remainingGuesses = 7;
-                    remainingLetters = 0;
                 }
             }
         ]);
@@ -212,8 +210,6 @@ function showGameOverMessage(){
                     closeMessage();
                     document.getElementById('gameWindow').classList.add('hidden');
                     document.getElementById('firstWindow').classList.remove('hidden');
-                    remainingGuesses = 7;
-                    remainingLetters = 0;
                 }
             }
         ]);
